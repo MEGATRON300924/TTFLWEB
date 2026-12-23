@@ -32,7 +32,7 @@ export default function TTFLSpotlightCarousel() {
           <p className="spotlight-heading-copy">Product launches, company announcements and stories from the ventures and services we're building.</p>
         </div>
         <div className="spotlight-carousel" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocusCapture={() => setPaused(true)} onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setPaused(false); }}>
-          <article className="spotlight-feature" aria-live="polite">
+          <article key={article.slug} className="spotlight-feature" aria-live="polite">
             <div className="spotlight-feature-side">
               <span className="spotlight-feature-index">0{active + 1} <i>/ 0{count}</i></span>
               <span className="spotlight-feature-mark" aria-hidden="true">TTFL<br />/ NEWS</span>
