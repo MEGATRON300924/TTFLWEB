@@ -8,9 +8,29 @@ export type SpotlightArticle = {
   paragraphs: string[];
   linkLabel?: string;
   externalUrl?: string;
+  featureUrl?: string;
+  logoPath?: string;
 };
 
 export const spotlightArticles: SpotlightArticle[] = [
+  {
+    slug: "introducing-max-ai-for-schools",
+    category: "MAX AI for Schools",
+    date: "December 23, 2026",
+    title: "Introducing MAX AI for Schools",
+    excerpt: "A dedicated educational AI experience designed to support schools, students and educators across the MAX AI Ecosystem.",
+    readTime: "3 min read",
+    logoPath: "/assets/max-ai-for-schools.svg",
+    paragraphs: [
+      "The Tron Forge Limited is introducing MAX AI for Schools, an education-focused initiative within the MAX AI Ecosystem.",
+      "MAX AI for Schools is being developed to give educational institutions a dedicated environment for their communities, supporting student and educator access to AI-powered learning and productivity tools.",
+      "The initiative is designed around institutional participation, with school onboarding and administration workflows that help institutions manage their presence and access.",
+      "Read the full announcement from the MAX AI Ecosystem for more information about the initiative."
+    ],
+    linkLabel: "Read the article",
+    externalUrl: "https://www.max-ai.name.ng/news/introducing-max-ai-for-schools",
+    featureUrl: "https://www.max-ai.name.ng/news/introducing-max-ai-for-schools"
+  },
   {
     slug: "ttfl-store-year-end-break-2026",
     category: "TTFL Store",
