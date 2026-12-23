@@ -45,8 +45,8 @@ export const spotlightArticles: SpotlightArticle[] = [
   {
     slug: "inside-the-max-ai-ecosystem",
     category: "MAX AI Ecosystem",
-    date: "December 20, 2026",
-    title: "Building a connected ecosystem of AI products",
+    date: "December 23, 2026",
+    title: "Inside the MAX AI Ecosystem: A connected product vision",
     excerpt: "A look at the broader vision behind MAX AI: useful products, connected experiences, and tools built around everyday needs.",
     readTime: "3 min read",
     paragraphs: [
